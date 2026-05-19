@@ -1,122 +1,49 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/profile-banner.png" alt="Abstract profile banner" width="100%" />
+</p>
 
-# Hi, I'm Jingyi
+Hi, I'm Jingyi.
 
-**Researcher @ BCI & Behavioral Neuroscience**
+I'm a student working around BCI, behavioral neuroscience, and the small systems that make experiments easier to run and reason about.
 
-Robotics · Neural Engineering · AI Agents
+I like building things, but I try to treat building as a way of thinking: a small tool can expose a vague assumption, make an experiment repeatable, or turn a question into something I can actually test.
 
----
+## What I am thinking about
 
-**54 Repos** | 32 Public | 22 Private | 20 Stars
+- How to make behavioral and neural experiments more closed-loop, observable, and forgiving.
+- How AI tools can help with research without replacing the slow work of understanding.
+- How much of "intelligence" in a lab system comes from good interfaces, clean feedback, and careful instrumentation.
+- How to stay humble when a prototype works, because working once is not the same as understanding.
 
-</div>
+## A few things I have built
 
----
+I keep this page curated on purpose. Not every repository belongs on a personal homepage.
 
-## 🔬 BCI & Neural Engineering
+| Project                                                   | Why it is here                                                                                          |
+| --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| [Harness](https://github.com/QiuYi111/Harness)               | A skill pack that gives AI coding assistants software engineering principles.                           |
+| [MiceCam](https://github.com/QiuYi111/MiceCam)               | A modern C++ camera capture system for behavioral recording with plugin-style multi backend support    |
+| [linear-light](https://github.com/QiuYi111/linear-light)     |  Treating Linear issues as durable AI agent sessions instead of disposable chat threads.               |
+| [Genesis](https://github.com/QiuYi111/Genesis)               | An LLM-based sociology simulation engine for watching simple agent behavior turn into social structure. |
+| [com.harp.unity](https://github.com/QiuYi111/com.harp.unity) | A minimal Unity package for Harp device communication, built to remove dependency friction.             |
 
-| Repo | Description | Stars |
-|------|-------------|-------|
-| [bci-sim-robot](https://github.com/QiuYi111/bci-sim-robot) | - ||
-| [Calibration](https://github.com/QiuYi111/Calibration) | - ||
-| [See-Shell](https://github.com/QiuYi111/See-Shell) | - ||
-| [ssvep](https://github.com/QiuYi111/ssvep) | - ||
-| [bci-sim](https://github.com/QiuYi111/bci-sim) | - ||
-| [intan](https://github.com/QiuYi111/intan) | - ||
+## AI attempts
 
-## 🐁 Behavioral & VR Research
+I spend a lot of time trying to understand what AI tools are actually good for in research and personal work. Most of my attempts are small, incomplete, and a little messy; that is part of the point.
 
-| Repo | Description | Stars |
-|------|-------------|-------|
-| [MiceCam](https://github.com/QiuYi111/MiceCam) | 行为学实验相机采集程序 ||
-| [treadmill-controller](https://github.com/QiuYi111/treadmill-controller) | Arduino UNO + TB6612 treadmill belt controller wit ||
-| [vr-beha](https://github.com/QiuYi111/vr-beha) | - ||
-| [miceManager](https://github.com/QiuYi111/miceManager) | - ||
-| [VR](https://github.com/QiuYi111/VR) | - ||
-| [UniBehavior](https://github.com/QiuYi111/UniBehavior) | - ||
+Some themes I keep coming back to:
 
-## 🤖 Robotics & AI Agents
+- AI as a thinking partner, not just a code generator.
+- Personal knowledge systems that stay useful after the initial excitement fades.
+- Agents that help with boring research maintenance work: checking, organizing, monitoring, and remembering.
+- Interfaces that make human judgment easier instead of hiding it.
 
-| Repo | Description | Stars |
-|------|-------------|-------|
-| [2ndBrain](https://github.com/QiuYi111/2ndBrain) | - ||
-| [Harness](https://github.com/QiuYi111/Harness) | - | 1|
-| [.openclaw](https://github.com/QiuYi111/.openclaw) | - ||
-| [AgenticRobots](https://github.com/QiuYi111/AgenticRobots) | - ||
-| [soulstealer](https://github.com/QiuYi111/soulstealer) | - ||
-| [schem-ai](https://github.com/QiuYi111/schem-ai) | - ||
-| [clawd](https://github.com/QiuYi111/clawd) | - ||
-| [MoltGen](https://github.com/QiuYi111/MoltGen) | - ||
-| [CreeperWater](https://github.com/QiuYi111/CreeperWater) | - ||
+## I would enjoy talking about
 
-## 🔧 Hardware & Embedded
+- BCI and behavioral neuroscience tooling.
+- Closed-loop experiment systems.
+- Lab automation and hardware-software interfaces.
+- AI agents for research workflows.
+- Notes, second brains, and ways to think more clearly with tools.
 
-| Repo | Description | Stars |
-|------|-------------|-------|
-| [linear-light](https://github.com/QiuYi111/linear-light) | - ||
-| [depthai-core](https://github.com/QiuYi111/depthai-core) | DepthAI C++ Library ||
-| [depthai-shared](https://github.com/QiuYi111/depthai-shared) | DepthAI Shared code and data ||
-| [Mancher](https://github.com/QiuYi111/Mancher) | - ||
-| [spi-coax](https://github.com/QiuYi111/spi-coax) | - ||
-
-## 🧪 Research Projects
-
-| Repo | Description | Stars |
-|------|-------------|-------|
-| [EWL](https://github.com/QiuYi111/EWL) | - ||
-| [AttnResVID](https://github.com/QiuYi111/AttnResVID) | DeepVID+AttensionRes ||
-| [Genesis](https://github.com/QiuYi111/Genesis) | - | 3|
-| [DeepVIDv2](https://github.com/QiuYi111/DeepVIDv2) | DeepVID v2: Self-Supervised Denoising with Decoupl ||
-| [rl-vr](https://github.com/QiuYi111/rl-vr) | - ||
-| [Experiments](https://github.com/QiuYi111/Experiments) | - ||
-
-## 🛠️ Tools & Utilities
-
-| Repo | Description | Stars |
-|------|-------------|-------|
-| [Portify](https://github.com/QiuYi111/Portify) | - ||
-| [learning-helper.skill](https://github.com/QiuYi111/learning-helper.skill) | - ||
-| [ppt-lint](https://github.com/QiuYi111/ppt-lint) | Configuration-driven PowerPoint format checker and ||
-| [HealthExport](https://github.com/QiuYi111/HealthExport) | - ||
-| [touchBart](https://github.com/QiuYi111/touchBart) | - ||
-| [xiaoyi](https://github.com/QiuYi111/xiaoyi) | - ||
-| [6AI](https://github.com/QiuYi111/6AI) | - ||
-| [SlidesForLLM](https://github.com/QiuYi111/SlidesForLLM) | - ||
-
-## 🏗️ Infrastructure & Config
-
-| Repo | Description | Stars |
-|------|-------------|-------|
-| [labs](https://github.com/QiuYi111/labs) | jingyi-lab 运维套件 — 电源管理、服务监控、GPU、自动巡检 ||
-| [chezmoi-dotfiles](https://github.com/QiuYi111/chezmoi-dotfiles) | - ||
-| [com.harp.unity](https://github.com/QiuYi111/com.harp.unity) | - ||
-| [anyBuntu](https://github.com/QiuYi111/anyBuntu) | - ||
-
-## 📝 Personal
-
-| Repo | Description | Stars |
-|------|-------------|-------|
-| [resume](https://github.com/QiuYi111/resume) | - ||
-| [JC](https://github.com/QiuYi111/JC) | - ||
-| [QiuYi111.github.io](https://github.com/QiuYi111/QiuYi111.github.io) | - ||
-
-## 📚 Knowledge Base
-
-| Repo | Description | Stars |
-|------|-------------|-------|
-| [second-brain](https://github.com/QiuYi111/second-brain) | LLM-maintained personal knowledge base for Obsidia ||
-
-## 📦 Archived
-
-| Repo | Description | Stars |
-|------|-------------|-------|
-| [MineContext-Glass](https://github.com/QiuYi111/MineContext-Glass) | - | 9|
-| [QiMenDunJia](https://github.com/QiuYi111/QiMenDunJia) | - | 3|
-| [LifeOps](https://github.com/QiuYi111/LifeOps) | - | 2|
-| [openV](https://github.com/QiuYi111/openV) | - | 1|
-| [vibe](https://github.com/QiuYi111/vibe) | - | 1|
-
----
-
-<div align="center"><i>Last updated: 2026-05-19</i></div>
+If something here overlaps with what you are thinking about, feel free to open an issue on a related repo or start a conversation.
