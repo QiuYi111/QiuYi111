@@ -13,7 +13,6 @@ I like building things, but I try to treat building as a way of thinking: a smal
 - How to make behavioral and neural experiments more closed-loop, observable, and forgiving.
 - How AI tools can help with research without replacing the slow work of understanding.
 - How much of "intelligence" in a lab system comes from good interfaces, clean feedback, and careful instrumentation.
-- How to stay humble when a prototype works, because working once is not the same as understanding.
 
 ## A few things I have built
 
@@ -23,7 +22,7 @@ I keep this page curated on purpose. Not every repository belongs on a personal 
 | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
 | [Harness](https://github.com/QiuYi111/Harness)               | A skill pack that gives AI coding assistants software engineering principles.                           |
 | [MiceCam](https://github.com/QiuYi111/MiceCam)               | A modern C++ camera capture system for behavioral recording with plugin-style multi backend support    |
-| [linear-light](https://github.com/QiuYi111/linear-light)     |  Treating Linear issues as durable AI agent sessions instead of disposable chat threads.               |
+| [linear-light](https://github.com/QiuYi111/linear-light)     | Treating Linear issues as durable AI agent sessions instead of disposable chat threads.                 |
 | [Genesis](https://github.com/QiuYi111/Genesis)               | An LLM-based sociology simulation engine for watching simple agent behavior turn into social structure. |
 | [com.harp.unity](https://github.com/QiuYi111/com.harp.unity) | A minimal Unity package for Harp device communication, built to remove dependency friction.             |
 
@@ -40,8 +39,7 @@ Some themes I keep coming back to:
 
 ## I would enjoy talking about
 
-- BCI and behavioral neuroscience tooling.
-- Closed-loop experiment systems.
+- BCI
 - Lab automation and hardware-software interfaces.
 - AI agents for research workflows.
 - Notes, second brains, and ways to think more clearly with tools.
